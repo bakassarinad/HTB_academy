@@ -76,11 +76,22 @@ Question:
 
 Answer: True
 
+2. Assign the Mimikatz alert (shown in the section) to yourself in TheHive, and go through the description and summary. Provide the username of the person who executed the Mimikatz tool. The answer format is "domain\user_name."
+
+Answer: insight/svc_deployer
+
 # Detection & Analysis Stage (Part 2)
 
 Question:   During an investigation, we discovered a malicious file with an MD5 hash value of 'b40f6b2c167239519fcfb2028ab2524a'. How do we usually call such a hash value in investigations? Answer format: Abbreviation
 
 Answer: IOC
+
+Question: In TheHive, check the alert with rule=92153 related to the VaultCli.dll module. What is the MD5 hash value mentioned in the alert?
+
+Answer: FCDE97D37B7C0CADB3BC71267BEB5405
+
+Question: True/False: As an analyst, you detected lateral movement attempts to systems owned by another department (e.g., finance). As it belongs to another department, you will not perform escalation internally.
+
 
 # Containment, Eradication, & Recovery Stage
 
@@ -95,9 +106,57 @@ Question: True or False: Patching a system is considered a short term containmen
 
 Answer: False
 
+Question: During recovery, IOCs are still observed intermittently. Should recovery proceed, or should the case be escalated back to the investigation phase? Answer format: Recovery/Investigation
+
+Answer: Investigation
+
 # Post-Incident Activivty Stage
 
 Question:
 True or False: We should train junior team members as part of these post-incident activities.
 
 Answer: True
+
+# Analysis of Insight Nexus Breach
+
+1. Question: Download the Wazuh exported logs file (i.e., wazuh_export.zip), and identify all events that indicate potential credential compromise. Check the event ID 4688 and verify the full path of the parent process name that executed a credential dumping tool. Answer format is C:\\Pr........
+
+Answer: C:\\Program Files\\Mozilla Firefox\\firefox.exe
+
+2. Question: Identify events that show persistence mechanisms. Type the value of imagePath for a persistence mechanism that took place on the host DB01.
+
+Answer: C:\\Windows\\PSEXESVC.exe
+
+3. Question: Identify exfiltration activity — file(s) uploaded or outbound traffic. What is the external IP address to which the file diagnostics_data.zip was uploaded?
+
+Answer: 93.184.216.34
+
+4. Question: Which user tried to connect to the file share \\fs01\projects?
+
+Answer: svc_admin
+
+# Skills Assessment
+
+1. Question: Open the alert "[InsightNexus] Admin Login via ManageEngine Web Console." Find the foreign IP address starting with "203" in the comments. Check VirusTotal for the information related to this IP address, and add the details as a comment in this alert. In VirusTotal, what is the name of the file starting with "Mango" in the Files Referring section?
+
+Answer: MangoJava.exe
+
+2. Question: In VirusTotal, go to the details of the IP address starting with "198." What is the name of the city shown in the Whois Lookup?
+
+Answer: Los Angeles
+
+3. Question: If malware downloads files from a C2 (Command and Control) server into the victim network, under what MITRE technique ID does this tool transfer technique fall? Type it as your answer. The format is T1***.
+
+Answer: T1105
+
+4. Question: Open TheHive and check the rule ID 92153 related to the VaultCli.dll module. What is the MITRE technique ID for this activity? The format is T1***.
+
+Answer: T1555
+
+5. Question: Download the "logs-wazuh.zip" file from resources, and identify the suspicious PowerShell command in the logs. Type the suspicious IP address after decoding the command.
+
+Answer: 198.51.100.24
+
+6. Question: In the same file (i.e., logs-wazuh.zip), identify the user who executed the suspicious PowerShell command. The format is domain\user.
+
+Answer: CORP\svc-update
