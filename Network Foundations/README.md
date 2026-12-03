@@ -57,3 +57,66 @@ Answer: Transport Layer
 9. Question: Which protocol provides fast, connectionless communication and operates at the Transport Layer?
 
 Answer: UDP
+
+# Components of a Network
+
+1. Question: What type of network cable is used to transmit data over long distances with minimal signal loss?
+
+Answer: fiber-optic
+
+2. Question: Which protocol manages data routing and delivery across networks?
+
+Answer: TCP/IP
+
+3. Question: What software is used to oversee and administer network operations? (Format: 3 words)
+
+Answer: Network Management Software
+
+4. Question: What software is used to protect individual devices from unauthorized network access? (Format: 1 word)
+
+Answer: Firewall
+
+5. Question: What type of cable is used to connect components within a local area network for high-speed data transfer?
+
+Answer: Ethernet
+
+
+6. Question: Which device connects multiple networks and manages data traffic to optimize performance?
+
+Answer: router
+
+# Network Communication
+
+1. Question: What protocol maps IP addresses to MAC addresses?
+
+Answer: ARP
+
+2. Question: Which IP version uses 128-bit addressing?
+
+Answer: IPv6
+
+3.Question: At which layer of the OSI model do ports operate? (Format: two words)
+
+Answer: Transport Layer
+
+4. Question: What is the designated port number for HTTP?
+
+Answer: 80
+
+5. Question: What is the first step in the process of a web browsing session? (Format: two words)
+
+Answer: DNS Lookup
+
+# Dynamic Host Configuration Protocol (DHCP)
+
+1. Question: What protocol automates IP address configuration for devices on a network?
+
+Answer: DHCP
+
+2. Question: What acronym describes the sequence of messages exchanged during the DHCP process?
+
+Answer: DORA 
+
+3. Question: What type of message does a client send to accept an IP address from a DHCP server?
+
+Answer: Request
