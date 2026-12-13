@@ -120,3 +120,82 @@ Answer: DORA
 3. Question: What type of message does a client send to accept an IP address from a DHCP server?
 
 Answer: Request
+
+# Network Address Translation (NAT)
+
+1. Question: What type of NAT allows multiple private IP addresses to share one public IP address using unique port numbers?
+
+Answer: PAT
+
+2. Question: What RFC specifies private IP ranges?
+
+Answer: RFC 1918
+
+3. Question: Which NAT type involves a one-to-one mapping of private IP addresses to public IP addresses?
+
+Answer: Static NAT
+
+4. Question: What type of NAT assigns a public IP from a pool as needed?
+
+Answer: Dynamic NAT
+
+5. Question: What device typically performs NAT in a home network?
+
+Answer: Router
+
+# Domain Name Resolution
+
+1. Question: What type of domain is `.com` considered as? (Format: Three words, example: One-Two Three)
+
+Answer: Top-Level Domain
+
+2. Question: In the domain `www.example.com`, what is `example` called?
+
+Answer: second-level domain
+
+3. Question: What is checked first in the DNS resolution process when you enter a domain name into a browser? (Format: Two words)
+What is checked first in the DNS resolution process when you enter a domain name into a browser? (Format: Two words)
+
+Answer: DNS Cache
+
+4. Question: What type of DNS server is typically provided by an Internet Service Provider?
+
+Answer: Recursive DNS Server
+
+5. Which server directs the recursive DNS server to the appropriate TLD name server?
+
+Answer: root server
+
+6. Question: What numerical label uniquely identifies a device on a network?
+
+Answer: IP Address 
+
+7. Question: In the URL "accounts.google.com", what is `accounts` considered as?
+
+Answer: subdomain
+
+# Internet Architecture
+
+1. Question: What type of architecture allows nodes to act as both client and server?
+
+Answer: Peer-to-Peer
+
+2. Question: What architecture combines elements of both Client-Server and Peer-to-Peer models?
+
+Answer: Hybrid
+
+3. Question: Which cloud service model involves accessing applications over the internet without managing the underlying infrastructure?
+
+Answer: SaaS
+
+4. Question: In which architecture is the control plane separated from the data plane? (Format: two words, one of which is hyphenated)
+
+Answer: Software-Defined Networking
+
+5. Question: Which architecture is known for decentralized data sharing without a central server?
+
+Answer: Peer-to-Peer
+
+6. Question: What model is used by video conferencing apps to combine centralized coordination with peer-to-peer data transfer?
+
+Answer: Hybrid
