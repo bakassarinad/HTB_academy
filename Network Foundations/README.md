@@ -199,3 +199,29 @@ Answer: Peer-to-Peer
 6. Question: What model is used by video conferencing apps to combine centralized coordination with peer-to-peer data transfer?
 
 Answer: Hybrid
+
+# Wireless Networks
+
+1. Question: What type of waves do wireless networks use to connect devices? (Format: two words)
+
+Answer: radio waves
+
+2. Question: What device combines the functions of routing and providing Wi-Fi coverage in a home network? (Format: two words)
+
+Answer: wireless router
+
+3. What is used by a mobile hotspot to connect devices to the internet? (Format: two words)
+
+Answer: cellular data
+
+4. Question: What structure supports antennas and communications equipment to create cellular network coverage? (Format: two words)
+
+Answer: cell tower
+
+5. Question: What manages multiple cell towers in cellular networks? (Format: three words)
+
+Answer: Base Station Controller
+
+6. Question: Which frequency band is known for better wall penetration but more prone to interference?
+
+Answer: 2.4 GHz
