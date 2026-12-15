@@ -225,3 +225,29 @@ Answer: Base Station Controller
 6. Question: Which frequency band is known for better wall penetration but more prone to interference?
 
 Answer: 2.4 GHz
+
+# Network Security
+
+1. Question: What device monitors network traffic and enforces rules to allow or block specific traffic?
+
+Answer: Firewall 
+
+2. Question: Which type of firewall operates at the network and transport layers of the OSI model? (Format: two words)
+
+Answer: Packet Filtering
+
+3. Question: What advanced feature does a Next-Generation Firewall include beyond stateful inspection? (Format: three words)
+
+Answer: deep packet inspection
+
+4. Question:Which system generates alerts for suspicious network activity without blocking it? (Format: acronym)
+
+Answer: IDS
+
+5. Question: Which system not only detects but also prevents suspicious network activity by blocking it? (Format: acronym)
+
+Answer: IPS
+
+6. Question: What detection method involves comparing network traffic against a database of known exploits? (Format: three words)
+
+Answer: signature-based detection
