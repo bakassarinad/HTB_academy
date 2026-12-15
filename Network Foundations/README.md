@@ -251,3 +251,39 @@ Answer: IPS
 6. Question: What detection method involves comparing network traffic against a database of known exploits? (Format: three words)
 
 Answer: signature-based detection
+
+# Skills Assessment
+
+1. Question: What IPv4 address is used when a host wants to send and receive network traffic to itself?
+
+Answer: 127.0.0.1
+
+2. Question: What is the the name of the Program listening on localhost:5901 of the Pwnbox?
+
+Answer: Xtigervnc
+
+3. Question: Which network interface allows us to interact with target machines in the HTB lab environment?
+
+Answer: tun0
+
+4. Question: What command-line tool is used to configure network interfaces and display their current status?
+
+Answer: ifconfig
+
+5. Question: What command-line tool is used to display network connections, routing information, and interface statistics?
+
+Answer: netstat
+
+Optional Exercise 1: What is the FTP command used to retrieve a file? (Format: XXXX)
+
+Answer: RETR
+
+Optional Exercise 2: Bypass the request filtering found on the target machine's HTTP service, and submit the flag found in the response. The flag will be in the format: HTB{...}
+
+Answer: HTB{S00n_2_B_N3tw0rk1ng_GURU!}
+
+└──╼ [★]$ nc -v 10.129.233.197 80
+
+GET / HTTP/1.1
+Host: 10.129.233.197
+User-Agent: Server Administrator
